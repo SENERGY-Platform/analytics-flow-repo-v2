@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/SENERGY-Platform/analytics-operator-repo-v2 v1.6.2
-	github.com/SENERGY-Platform/analytics-pipeline v0.4.5
+	github.com/SENERGY-Platform/analytics-pipeline v0.4.11
 	github.com/SENERGY-Platform/gin-middleware v0.14.5
 	github.com/SENERGY-Platform/go-service-base/config-hdl v1.2.0
 	github.com/SENERGY-Platform/go-service-base/logger v1.0.0
